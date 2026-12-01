@@ -1,0 +1,3 @@
+[submodule "drone/CF-Drone"]
+	path = drone/CF-Drone
+	url = https://github.com/songge8/CF-Drone.git
